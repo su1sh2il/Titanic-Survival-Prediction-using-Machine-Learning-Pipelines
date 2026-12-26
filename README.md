@@ -1,4 +1,4 @@
-# End-to-End Titanic Survival Prediction Pipeline
+# Titanic Survival Prediction Pipeline
 
 ![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.8-F7931E?logo=scikit-learn&logoColor=white)
